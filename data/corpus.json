@@ -117,7 +117,7 @@
     {
       "template": "contacts",
       "patient": "pat_002",
-      "text": "Телефон для связи: +7 997 344-13-11. Электронная почта: кузнецова.татьяна46@example.org.",
+      "text": "Телефон для связи: +7 997 344-13-11. Электронная почта: kuznetsova.tatyana46@example.org.",
       "entities": [
         {
           "start": 19,
@@ -127,9 +127,9 @@
         },
         {
           "start": 56,
-          "end": 87,
+          "end": 88,
           "label": "ПОЧТА",
-          "value": "кузнецова.татьяна46@example.org"
+          "value": "kuznetsova.tatyana46@example.org"
         }
       ],
       "id": "rec_0004",
@@ -351,7 +351,7 @@
     {
       "template": "contacts",
       "patient": "pat_006",
-      "text": "Телефон для связи: 8-980-163-87-54. Электронная почта: мельников-печерскийа.ксения50@example.org.",
+      "text": "Телефон для связи: 8-980-163-87-54. Электронная почта: melnikov-pecherskiya.kseniya50@example.org.",
       "entities": [
         {
           "start": 19,
@@ -361,9 +361,9 @@
         },
         {
           "start": 55,
-          "end": 96,
+          "end": 97,
           "label": "ПОЧТА",
-          "value": "мельников-печерскийа.ксения50@example.org"
+          "value": "melnikov-pecherskiya.kseniya50@example.org"
         }
       ],
       "id": "rec_0012",
@@ -600,7 +600,7 @@
     {
       "template": "contacts",
       "patient": "pat_011",
-      "text": "Телефон для связи: 8-952-194-12-12. Электронная почта: громова.татьяна46@example.org.",
+      "text": "Телефон для связи: 8-952-194-12-12. Электронная почта: gromova.tatyana46@example.org.",
       "entities": [
         {
           "start": 19,
@@ -612,7 +612,7 @@
           "start": 55,
           "end": 84,
           "label": "ПОЧТА",
-          "value": "громова.татьяна46@example.org"
+          "value": "gromova.tatyana46@example.org"
         }
       ],
       "id": "rec_0021",
@@ -741,7 +741,7 @@
     {
       "template": "contacts",
       "patient": "pat_013",
-      "text": "Телефон для связи: 8-989-980-93-71. Электронная почта: мельников-печерский.андрей63@example.org.",
+      "text": "Телефон для связи: 8-989-980-93-71. Электронная почта: melnikov-pecherskiy.andrey63@example.org.",
       "entities": [
         {
           "start": 19,
@@ -753,7 +753,7 @@
           "start": 55,
           "end": 95,
           "label": "ПОЧТА",
-          "value": "мельников-печерский.андрей63@example.org"
+          "value": "melnikov-pecherskiy.andrey63@example.org"
         }
       ],
       "id": "rec_0026",
@@ -1071,7 +1071,7 @@
     {
       "template": "contacts",
       "patient": "pat_019",
-      "text": "Телефон для связи: +7 926 698-31-85. Электронная почта: орлов.иван72@example.org.",
+      "text": "Телефон для связи: +7 926 698-31-85. Электронная почта: orlov.ivan72@example.org.",
       "entities": [
         {
           "start": 19,
@@ -1083,7 +1083,7 @@
           "start": 56,
           "end": 80,
           "label": "ПОЧТА",
-          "value": "орлов.иван72@example.org"
+          "value": "orlov.ivan72@example.org"
         }
       ],
       "id": "rec_0038",
@@ -1119,7 +1119,7 @@
     {
       "template": "contacts",
       "patient": "pat_020",
-      "text": "Телефон для связи: +7 931 273-20-89. Электронная почта: тихонова.дарья05@example.org.",
+      "text": "Телефон для связи: +7 931 273-20-89. Электронная почта: tikhonova.darya05@example.org.",
       "entities": [
         {
           "start": 19,
@@ -1129,9 +1129,9 @@
         },
         {
           "start": 56,
-          "end": 84,
+          "end": 85,
           "label": "ПОЧТА",
-          "value": "тихонова.дарья05@example.org"
+          "value": "tikhonova.darya05@example.org"
         }
       ],
       "id": "rec_0040",
@@ -1221,7 +1221,7 @@
     {
       "template": "contacts",
       "patient": "pat_022",
-      "text": "Телефон для связи: +7 965 118-49-73. Электронная почта: мельников-печерский.дмитрий06@example.org.",
+      "text": "Телефон для связи: +7 965 118-49-73. Электронная почта: melnikov-pecherskiy.dmitriy06@example.org.",
       "entities": [
         {
           "start": 19,
@@ -1233,7 +1233,7 @@
           "start": 56,
           "end": 97,
           "label": "ПОЧТА",
-          "value": "мельников-печерский.дмитрий06@example.org"
+          "value": "melnikov-pecherskiy.dmitriy06@example.org"
         }
       ],
       "id": "rec_0044",
@@ -1389,7 +1389,7 @@
     {
       "template": "contacts",
       "patient": "pat_025",
-      "text": "Телефон для связи: 8-980-589-24-91. Электронная почта: петрова.елена64@example.org.",
+      "text": "Телефон для связи: 8-980-589-24-91. Электронная почта: petrova.elena64@example.org.",
       "entities": [
         {
           "start": 19,
@@ -1401,7 +1401,7 @@
           "start": 55,
           "end": 82,
           "label": "ПОЧТА",
-          "value": "петрова.елена64@example.org"
+          "value": "petrova.elena64@example.org"
         }
       ],
       "id": "rec_0050",
@@ -1572,7 +1572,7 @@
     {
       "template": "contacts",
       "patient": "pat_029",
-      "text": "Телефон для связи: +7 (945) 305-96-49. Электронная почта: волкова.анна54@example.org.",
+      "text": "Телефон для связи: +7 (945) 305-96-49. Электронная почта: volkova.anna54@example.org.",
       "entities": [
         {
           "start": 19,
@@ -1584,7 +1584,7 @@
           "start": 58,
           "end": 84,
           "label": "ПОЧТА",
-          "value": "волкова.анна54@example.org"
+          "value": "volkova.anna54@example.org"
         }
       ],
       "id": "rec_0057",
@@ -1755,7 +1755,7 @@
     {
       "template": "contacts",
       "patient": "pat_032",
-      "text": "Телефон для связи: +7 959 716-32-98. Электронная почта: кузнецова.вера78@example.org.",
+      "text": "Телефон для связи: +7 959 716-32-98. Электронная почта: kuznetsova.vera78@example.org.",
       "entities": [
         {
           "start": 19,
@@ -1765,9 +1765,9 @@
         },
         {
           "start": 56,
-          "end": 84,
+          "end": 85,
           "label": "ПОЧТА",
-          "value": "кузнецова.вера78@example.org"
+          "value": "kuznetsova.vera78@example.org"
         }
       ],
       "id": "rec_0064",
@@ -2229,7 +2229,7 @@
     {
       "template": "contacts",
       "patient": "pat_040",
-      "text": "Телефон для связи: +7 (907) 624-94-12. Электронная почта: тихонова.ксения27@example.org.",
+      "text": "Телефон для связи: +7 (907) 624-94-12. Электронная почта: tikhonova.kseniya27@example.org.",
       "entities": [
         {
           "start": 19,
@@ -2239,9 +2239,9 @@
         },
         {
           "start": 58,
-          "end": 87,
+          "end": 89,
           "label": "ПОЧТА",
-          "value": "тихонова.ксения27@example.org"
+          "value": "tikhonova.kseniya27@example.org"
         }
       ],
       "id": "rec_0080",
@@ -2304,7 +2304,7 @@
     {
       "template": "contacts",
       "patient": "pat_042",
-      "text": "Телефон для связи: +7 (969) 230-82-19. Электронная почта: петрова.вера19@example.org.",
+      "text": "Телефон для связи: +7 (969) 230-82-19. Электронная почта: petrova.vera19@example.org.",
       "entities": [
         {
           "start": 19,
@@ -2316,7 +2316,7 @@
           "start": 58,
           "end": 84,
           "label": "ПОЧТА",
-          "value": "петрова.вера19@example.org"
+          "value": "petrova.vera19@example.org"
         }
       ],
       "id": "rec_0083",
@@ -2352,7 +2352,7 @@
     {
       "template": "contacts",
       "patient": "pat_043",
-      "text": "Телефон для связи: +7 976 040-55-94. Электронная почта: николаева.ирина33@example.org.",
+      "text": "Телефон для связи: +7 976 040-55-94. Электронная почта: nikolaeva.irina33@example.org.",
       "entities": [
         {
           "start": 19,
@@ -2364,7 +2364,7 @@
           "start": 56,
           "end": 85,
           "label": "ПОЧТА",
-          "value": "николаева.ирина33@example.org"
+          "value": "nikolaeva.irina33@example.org"
         }
       ],
       "id": "rec_0085",
@@ -2400,7 +2400,7 @@
     {
       "template": "contacts",
       "patient": "pat_044",
-      "text": "Телефон для связи: +7 (974) 446-81-62. Электронная почта: тихонова.анна61@example.org.",
+      "text": "Телефон для связи: +7 (974) 446-81-62. Электронная почта: tikhonova.anna61@example.org.",
       "entities": [
         {
           "start": 19,
@@ -2410,9 +2410,9 @@
         },
         {
           "start": 58,
-          "end": 85,
+          "end": 86,
           "label": "ПОЧТА",
-          "value": "тихонова.анна61@example.org"
+          "value": "tikhonova.anna61@example.org"
         }
       ],
       "id": "rec_0087",
@@ -2448,7 +2448,7 @@
     {
       "template": "contacts",
       "patient": "pat_045",
-      "text": "Телефон для связи: +7 (940) 258-41-14. Электронная почта: волкова.дарья52@example.org.",
+      "text": "Телефон для связи: +7 (940) 258-41-14. Электронная почта: volkova.darya52@example.org.",
       "entities": [
         {
           "start": 19,
@@ -2460,7 +2460,7 @@
           "start": 58,
           "end": 85,
           "label": "ПОЧТА",
-          "value": "волкова.дарья52@example.org"
+          "value": "volkova.darya52@example.org"
         }
       ],
       "id": "rec_0089",
@@ -2496,7 +2496,7 @@
     {
       "template": "contacts",
       "patient": "pat_046",
-      "text": "Телефон для связи: +7 (970) 134-36-56. Электронная почта: орлов.алексей63@example.org.",
+      "text": "Телефон для связи: +7 (970) 134-36-56. Электронная почта: orlov.aleksey63@example.org.",
       "entities": [
         {
           "start": 19,
@@ -2508,7 +2508,7 @@
           "start": 58,
           "end": 85,
           "label": "ПОЧТА",
-          "value": "орлов.алексей63@example.org"
+          "value": "orlov.aleksey63@example.org"
         }
       ],
       "id": "rec_0091",
@@ -2610,7 +2610,7 @@
     {
       "template": "contacts",
       "patient": "pat_048",
-      "text": "Телефон для связи: 8-968-495-44-42. Электронная почта: новиков-прибойа.анна70@example.org.",
+      "text": "Телефон для связи: 8-968-495-44-42. Электронная почта: novikov-priboya.anna70@example.org.",
       "entities": [
         {
           "start": 19,
@@ -2622,7 +2622,7 @@
           "start": 55,
           "end": 89,
           "label": "ПОЧТА",
-          "value": "новиков-прибойа.анна70@example.org"
+          "value": "novikov-priboya.anna70@example.org"
         }
       ],
       "id": "rec_0095",
@@ -2670,7 +2670,7 @@
     {
       "template": "contacts",
       "patient": "pat_049",
-      "text": "Телефон для связи: 8-912-895-56-12. Электронная почта: николаева.светлана59@example.org.",
+      "text": "Телефон для связи: 8-912-895-56-12. Электронная почта: nikolaeva.svetlana59@example.org.",
       "entities": [
         {
           "start": 19,
@@ -2682,7 +2682,7 @@
           "start": 55,
           "end": 87,
           "label": "ПОЧТА",
-          "value": "николаева.светлана59@example.org"
+          "value": "nikolaeva.svetlana59@example.org"
         }
       ],
       "id": "rec_0097",
@@ -2904,7 +2904,7 @@
     {
       "template": "contacts",
       "patient": "pat_053",
-      "text": "Телефон для связи: 8-930-390-73-45. Электронная почта: николаева.ирина90@example.org.",
+      "text": "Телефон для связи: 8-930-390-73-45. Электронная почта: nikolaeva.irina90@example.org.",
       "entities": [
         {
           "start": 19,
@@ -2916,7 +2916,7 @@
           "start": 55,
           "end": 84,
           "label": "ПОЧТА",
-          "value": "николаева.ирина90@example.org"
+          "value": "nikolaeva.irina90@example.org"
         }
       ],
       "id": "rec_0105",
@@ -3006,7 +3006,7 @@
     {
       "template": "contacts",
       "patient": "pat_055",
-      "text": "Телефон для связи: +7 941 765-53-22. Электронная почта: петров-водкина.татьяна70@example.org.",
+      "text": "Телефон для связи: +7 941 765-53-22. Электронная почта: petrov-vodkina.tatyana70@example.org.",
       "entities": [
         {
           "start": 19,
@@ -3018,7 +3018,7 @@
           "start": 56,
           "end": 92,
           "label": "ПОЧТА",
-          "value": "петров-водкина.татьяна70@example.org"
+          "value": "petrov-vodkina.tatyana70@example.org"
         }
       ],
       "id": "rec_0109",
@@ -3093,7 +3093,7 @@
     {
       "template": "contacts",
       "patient": "pat_056",
-      "text": "Телефон для связи: +7 950 014-33-68. Электронная почта: петров-водкина.ирина48@example.org.",
+      "text": "Телефон для связи: +7 950 014-33-68. Электронная почта: petrov-vodkina.irina48@example.org.",
       "entities": [
         {
           "start": 19,
@@ -3105,7 +3105,7 @@
           "start": 56,
           "end": 90,
           "label": "ПОЧТА",
-          "value": "петров-водкина.ирина48@example.org"
+          "value": "petrov-vodkina.irina48@example.org"
         }
       ],
       "id": "rec_0112",
@@ -3114,7 +3114,7 @@
     {
       "template": "contacts",
       "patient": "pat_057",
-      "text": "Телефон для связи: +7 960 025-79-71. Электронная почта: тихонова.светлана79@example.org.",
+      "text": "Телефон для связи: +7 960 025-79-71. Электронная почта: tikhonova.svetlana79@example.org.",
       "entities": [
         {
           "start": 19,
@@ -3124,9 +3124,9 @@
         },
         {
           "start": 56,
-          "end": 87,
+          "end": 88,
           "label": "ПОЧТА",
-          "value": "тихонова.светлана79@example.org"
+          "value": "tikhonova.svetlana79@example.org"
         }
       ],
       "id": "rec_0113",
@@ -3162,7 +3162,7 @@
     {
       "template": "contacts",
       "patient": "pat_058",
-      "text": "Телефон для связи: +7 938 504-14-12. Электронная почта: громова.светлана69@example.org.",
+      "text": "Телефон для связи: +7 938 504-14-12. Электронная почта: gromova.svetlana69@example.org.",
       "entities": [
         {
           "start": 19,
@@ -3174,7 +3174,7 @@
           "start": 56,
           "end": 86,
           "label": "ПОЧТА",
-          "value": "громова.светлана69@example.org"
+          "value": "gromova.svetlana69@example.org"
         }
       ],
       "id": "rec_0115",
@@ -3237,7 +3237,7 @@
     {
       "template": "contacts",
       "patient": "pat_059",
-      "text": "Телефон для связи: +7 956 973-30-46. Электронная почта: мельников-печерский.николай88@example.org.",
+      "text": "Телефон для связи: +7 956 973-30-46. Электронная почта: melnikov-pecherskiy.nikolay88@example.org.",
       "entities": [
         {
           "start": 19,
@@ -3249,7 +3249,7 @@
           "start": 56,
           "end": 97,
           "label": "ПОЧТА",
-          "value": "мельников-печерский.николай88@example.org"
+          "value": "melnikov-pecherskiy.nikolay88@example.org"
         }
       ],
       "id": "rec_0118",
@@ -3312,7 +3312,7 @@
     {
       "template": "contacts",
       "patient": "pat_061",
-      "text": "Телефон для связи: +7 (975) 221-29-42. Электронная почта: петров-водкин.роман77@example.org.",
+      "text": "Телефон для связи: +7 (975) 221-29-42. Электронная почта: petrov-vodkin.roman77@example.org.",
       "entities": [
         {
           "start": 19,
@@ -3324,7 +3324,7 @@
           "start": 58,
           "end": 91,
           "label": "ПОЧТА",
-          "value": "петров-водкин.роман77@example.org"
+          "value": "petrov-vodkin.roman77@example.org"
         }
       ],
       "id": "rec_0121",

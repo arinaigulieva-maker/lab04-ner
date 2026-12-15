@@ -32,6 +32,13 @@ MONTHS = ["января", "февраля", "марта", "апреля", "ма�
 LABELS = ["ИМЯ", "ДАТА", "ТЕЛЕФОН", "ПОЧТА", "ИДЕНТИФИКАТОР",
           "МЕСТО", "ОРГАНИЗАЦИЯ", "ВОЗРАСТ"]
 
+TRANSLIT = str.maketrans({
+    "а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ё": "e",
+    "ж": "zh", "з": "z", "и": "i", "й": "y", "к": "k", "л": "l", "м": "m",
+    "н": "n", "о": "o", "п": "p", "р": "r", "с": "s", "т": "t", "у": "u",
+    "ф": "f", "х": "kh", "ц": "ts", "ч": "ch", "ш": "sh", "щ": "sch",
+    "ъ": "", "ы": "y", "ь": "", "э": "e", "ю": "yu", "я": "ya"})
+
 
 class Patient:
     def __init__(self, idx, rnd):
@@ -91,7 +98,8 @@ def phone_str(rnd):
 
 
 def email_str(p, rnd):
-    return f"{p.surname.lower()}.{p.name.lower()}{rnd.randint(1, 99):02d}@example.org"
+    return (f"{p.surname.lower().translate(TRANSLIT)}."
+            f"{p.name.lower().translate(TRANSLIT)}{rnd.randint(1, 99):02d}@example.org")
 
 
 def id_str(rnd):
