@@ -1,0 +1,107 @@
+{
+  "model_name": "models\\base\\scibert",
+  "tokenizer": "models\\base\\scibert",
+  "epochs": 15,
+  "batch": 8,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "max_len": 128,
+  "seed": 42,
+  "scheduler": "linear",
+  "class_weights": "1/sqrt(частота)",
+  "best_epoch": 15,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.4241,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 2,
+      "loss": 0.002,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 3,
+      "loss": 0.0022,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 0.9998
+    },
+    {
+      "epoch": 4,
+      "loss": 0.0008,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 5,
+      "loss": 0.0007,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 6,
+      "loss": 0.0014,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 7,
+      "loss": 0.0004,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 8,
+      "loss": 0.0003,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 9,
+      "loss": 0.0002,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 10,
+      "loss": 0.0002,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 11,
+      "loss": 0.0003,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 12,
+      "loss": 0.0002,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 13,
+      "loss": 0.0002,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 14,
+      "loss": 0.0002,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    },
+    {
+      "epoch": 15,
+      "loss": 0.0002,
+      "val_micro_F1": 1.0,
+      "train_micro_F1": 1.0
+    }
+  ],
+  "device": "cpu",
+  "label_strategy": "первый подтокен слова, остальные игнорируются"
+}

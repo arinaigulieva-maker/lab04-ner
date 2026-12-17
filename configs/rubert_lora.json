@@ -1,0 +1,39 @@
+{
+  "approach": "LoRA (r=8, alpha=16) на query/value + голова классификации",
+  "model_name": "models\\base\\rubert",
+  "epochs": 5,
+  "batch": 8,
+  "lr": 0.001,
+  "seed": 42,
+  "trainable_params": 307985,
+  "total_params": 178024721,
+  "best_epoch": 5,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.3461,
+      "val_micro_F1": 1.0
+    },
+    {
+      "epoch": 2,
+      "loss": 0.0032,
+      "val_micro_F1": 1.0
+    },
+    {
+      "epoch": 3,
+      "loss": 0.0023,
+      "val_micro_F1": 1.0
+    },
+    {
+      "epoch": 4,
+      "loss": 0.0014,
+      "val_micro_F1": 0.9974
+    },
+    {
+      "epoch": 5,
+      "loss": 0.0012,
+      "val_micro_F1": 1.0
+    }
+  ],
+  "device": "cpu"
+}

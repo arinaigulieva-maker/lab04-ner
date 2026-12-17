@@ -1,0 +1,38 @@
+{
+  "approach": "BERT + CRF голова (собственная реализация)",
+  "model_name": "models\\base\\rubert",
+  "epochs": 5,
+  "batch": 8,
+  "lr": 2e-05,
+  "seed": 42,
+  "max_len": 128,
+  "best_epoch": 5,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 6.9644,
+      "val_micro_F1": 1.0
+    },
+    {
+      "epoch": 2,
+      "loss": 0.0132,
+      "val_micro_F1": 1.0
+    },
+    {
+      "epoch": 3,
+      "loss": 0.0005,
+      "val_micro_F1": 1.0
+    },
+    {
+      "epoch": 4,
+      "loss": 0.0003,
+      "val_micro_F1": 1.0
+    },
+    {
+      "epoch": 5,
+      "loss": 0.0091,
+      "val_micro_F1": 1.0
+    }
+  ],
+  "device": "cpu"
+}

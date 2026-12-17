@@ -1,0 +1,28 @@
+{
+  "approach": "BERT дообучение (baseline)",
+  "model_name": "models/base/rubert",
+  "epochs": 3,
+  "batch": 8,
+  "lr": 2e-05,
+  "seed": 42,
+  "max_len": 256,
+  "best_epoch": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.5711,
+      "val_micro_F1": 1.0
+    },
+    {
+      "epoch": 2,
+      "loss": 0.0171,
+      "val_micro_F1": 1.0
+    },
+    {
+      "epoch": 3,
+      "loss": 0.0119,
+      "val_micro_F1": 1.0
+    }
+  ],
+  "device": "cpu"
+}
